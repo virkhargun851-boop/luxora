@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About – Luxora Premium Footwear</title>
+    <meta name="description" content="Learn about Luxora's story and get in touch with our team." />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+    <div class="loader-overlay" id="loader">
+        <div class="loader-spinner"></div>
+        <p class="loader-text">Luxora</p>
+    </div>
+
+    <nav class="navbar scrolled" id="navbar">
+        <a href="index.html" class="nav-logo">Luxora</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="product.html">Details</a></li>
+            <li><a href="contact.html" class="active">About</a></li>
+        </ul>
+        <div style="display:flex;align-items:center;gap:1.25rem;">
+            <a href="#" class="nav-cart" id="cartIcon"><i class="fas fa-shopping-bag"></i><span class="cart-count"
+                    id="cartCount">0</span></a>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <section class="about-hero section">
+        <div class="container">
+            <h1 class="section-title">Our Story</h1>
+            <p class="section-subtitle" style="color:rgba(255,255,255,0.5);">The journey behind every pair of Luxora
+                shoes</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="brand-story">
+                <div class="brand-story-img reveal"><img src="images/hero_banner.png" alt="Luxora craftsmanship" />
+                </div>
+                <div class="brand-story-content reveal">
+                    <h3>Crafted With Passion, Worn With Pride</h3>
+                    <p>Founded in 2018, Luxora was born from a simple belief: that exceptional footwear should be
+                        accessible without compromising on quality. Every pair tells a story of meticulous
+                        craftsmanship, blending heritage techniques with modern design.</p>
+                    <p>Our artisans source only the finest Italian leathers and sustainable materials, ensuring each
+                        shoe not only looks remarkable but feels extraordinary.</p>
+                    <p>We believe the right pair of shoes doesn't just complete an outfit — it defines a character. Step
+                        into Luxora, and step into elegance.</p>
+                    <div class="brand-values">
+                        <div class="brand-value">
+                            <div class="brand-value-num">50K+</div>
+                            <div class="brand-value-label">Happy Customers</div>
+                        </div>
+                        <div class="brand-value">
+                            <div class="brand-value-num">120+</div>
+                            <div class="brand-value-label">Unique Styles</div>
+                        </div>
+                        <div class="brand-value">
+                            <div class="brand-value-num">15</div>
+                            <div class="brand-value-label">Countries</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <p class="section-subtitle reveal">We'd love to hear from you</p>
+            <div class="contact-layout">
+                <div class="contact-form-wrapper reveal">
+                    <h3 class="contact-form-title">Send a Message</h3>
+                    <p class="contact-form-subtitle">Fill out the form and we'll get back within 24 hours.</p>
+                    <form id="contactForm">
+                        <div class="form-group"><label for="contactName">Your Name</label><input type="text"
+                                id="contactName" placeholder="John Doe" required /></div>
+                        <div class="form-group"><label for="contactEmail">Email Address</label><input type="email"
+                                id="contactEmail" placeholder="john@example.com" required /></div>
+                        <div class="form-group"><label for="contactMessage">Message</label><textarea id="contactMessage"
+                                placeholder="Tell us how we can help..." required></textarea></div>
+                        <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+                        <div class="form-success" id="formSuccess"><i class="fas fa-check-circle"></i> Thank you! Your
+                            message has been sent successfully.</div>
+                    </form>
+                </div>
+                <div class="contact-info reveal">
+                    <div class="contact-map"><iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.084!2d-122.4194!3d37.7749!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zM3nCsDQ2JzI5LjYiTiAxMjLCsDI1JzA5LjgiVw!5e0!3m2!1sen!2sus!4v1!"
+                            allowfullscreen="" loading="lazy"></iframe></div>
+                    <div class="contact-details">
+                        <div class="contact-detail-item"><span class="contact-detail-icon"><i
+                                    class="fas fa-map-marker-alt"></i></span>
+                            <div>
+                                <p class="contact-detail-label">Visit Us</p>
+                                <p class="contact-detail-value">123 Luxora Avenue, San Francisco, CA 94102</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item"><span class="contact-detail-icon"><i
+                                    class="fas fa-envelope"></i></span>
+                            <div>
+                                <p class="contact-detail-label">Email</p>
+                                <p class="contact-detail-value">hello@luxora.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item"><span class="contact-detail-icon"><i
+                                    class="fas fa-phone"></i></span>
+                            <div>
+                                <p class="contact-detail-label">Call Us</p>
+                                <p class="contact-detail-value">+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-social">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-brand-name">Luxora</h3>
+                    <p class="footer-brand-text">Redefining luxury footwear since 2018.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i
+                                class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a
+                            href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="product.html">Collections</a></li>
+                        <li><a href="contact.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Stay Updated</h4>
+                    <p class="footer-newsletter-text">Subscribe for exclusive drops and offers.</p>
+                    <form class="footer-newsletter-form" onsubmit="return false;"><input type="email"
+                            placeholder="Enter your email" /><button type="submit">Join</button></form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2026 Luxora. All rights reserved.</p>
+                <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Service</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+    <div class="cart-toast" id="cartToast"><span class="toast-icon"><i class="fas fa-check-circle"></i></span><span
+            id="toastText">Added to cart!</span></div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

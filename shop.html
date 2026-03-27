@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop – Luxora Premium Footwear</title>
+    <meta name="description"
+        content="Browse Luxora's full collection of premium sneakers, formal shoes, and casual footwear. Filter by category and price." />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div class="loader-overlay" id="loader">
+        <div class="loader-spinner"></div>
+        <p class="loader-text">Luxora</p>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar scrolled" id="navbar">
+        <a href="index.html" class="nav-logo">Luxora</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html" class="active">Shop</a></li>
+            <li><a href="product.html">Details</a></li>
+            <li><a href="contact.html">About</a></li>
+        </ul>
+        <div style="display:flex;align-items:center;gap:1.25rem;">
+            <a href="#" class="nav-cart" id="cartIcon">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </a>
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Shop Hero -->
+    <section class="shop-hero section">
+        <div class="container">
+            <h1 class="section-title">Our Collection</h1>
+            <p class="section-subtitle" style="color:rgba(255,255,255,0.5);">Discover footwear crafted for perfection
+            </p>
+        </div>
+    </section>
+
+    <!-- Shop Content -->
+    <section class="section" style="padding-top:40px;">
+        <div class="container">
+            <button class="btn btn-dark filter-toggle" id="filterToggle">
+                <i class="fas fa-sliders-h"></i> Filters
+            </button>
+            <div class="shop-layout">
+                <!-- Sidebar -->
+                <aside class="shop-sidebar" id="shopSidebar">
+                    <div class="filter-group">
+                        <h4 class="filter-title">Category</h4>
+                        <label class="filter-option">
+                            <input type="checkbox" value="sneakers" class="cat-filter" /> Sneakers
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="formal" class="cat-filter" /> Formal
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="casual" class="cat-filter" /> Casual
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="boots" class="cat-filter" /> Boots
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" value="sport" class="cat-filter" /> Sport
+                        </label>
+                    </div>
+                    <div class="filter-group">
+                        <h4 class="filter-title">Price Range</h4>
+                        <div class="price-btns">
+                            <button class="price-btn" data-min="0" data-max="9999">All</button>
+                            <button class="price-btn" data-min="0" data-max="150">Under $150</button>
+                            <button class="price-btn" data-min="150" data-max="250">$150 – $250</button>
+                            <button class="price-btn" data-min="250" data-max="9999">$250+</button>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- Sneakers -->
+                    <div class="product-card reveal" data-category="sneakers" data-price="189">
+                        <div class="product-card-img">
+                            <img src="images/sneakers_white_gold.png" alt="Royal Glide" />
+                            <div class="product-card-overlay">
+                                <button class="btn btn-primary add-cart-btn" data-name="Royal Glide">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card-body">
+                            <h4 class="product-card-name">Royal Glide</h4>
+                            <p class="product-card-price">$189</p>
+                            <div class="product-card-rating">★★★★★ <span
+                                    style="color:var(--grey);font-size:0.75rem;margin-left:4px;">(42)</span></div>
+                        </div>
+                    </div>
+
+                    <div class="product-card reveal" data-category="sneakers" data-price="169">
+                        <div class="product-card-img">
+                            <img src="images/sport_runners.png" alt="Cloud Walker" />
+                            <div class="product-card-overlay">
+                                <button class="btn btn-primary add-cart-btn" data-name="Cloud Walker">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card-body">
+                            <h4 class="product-card-name">Cloud Walker</h4>
+                            <p class="product-card-price">$169</p>
+                            <div class="product-card-rating">★★★★☆ <span
+                                    style="color:var(--grey);font-size:0.75rem;margin-left:4px;">(28)</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Formal -->
+                    <div class="product-card reveal" data-category="formal" data-price="249">
+                        <div class="product-card-img">
+                            <img src="images/formal_black.png" alt="Onyx Oxford" />
+                            <div class="product-card-overlay">
+                                <button class="btn btn-primary add-cart-btn" data-name="Onyx Oxford">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card-body">
+                            <h4 class="product-card-name">Onyx Oxford</h4>
+                            <p class="product-card-price">$249</p>
+                            <div class="product-card-rating">★★★★★ <span
+                                    style="color:var(--grey);font-size:0.75rem;margin-left:4px;">(56)</span></div>
+                        </div>
+                    </div>
+
+                    <div class="product-card reveal" data-category="formal" data-price="279">
+                        <div class="product-card-img">
+                            <img src="images/hero_banner.png" alt="Noir Elite" />
+                            <div class="product-card-overlay">
+                                <button class="btn btn-primary add-cart-btn" data-name="Noir Elite">Add to Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card-body">
+                            <h4 class="product-card-name">Noir Elite</h4>
+                            <p class="product-card-price">$279</p>
+                            <div class="product-card-rating">★★★★★ <span
+                                    style="color:var(--grey);font-size:0.75rem;margin-left:4px;">(34)</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Casual -->
+                    <div class="product-card reveal" data-category="casual" data-price="159">
+                        <div class="product-card-img">
+                            <img src="images/casual_loafers.png" alt="Sahara Loafer" />
+                            <div class="product-card-overlay">
+                                <button class="btn btn-primary add-cart-btn" data-name="Sahara Loafer">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card-body">
+                            <h4 class="product-card-name">Sahara Loafer</h4>
+                            <p class="product-card-price">$159</p>
+                            <div class="product-card-rating">★★★★☆ <span
+                                    style="color:var(--grey);font-size:0.75rem;margin-left:4px;">(19)</span></div>
+                        </div>
+                    </div>
+
+                    <div class="product-card reveal" data-category="casual" data-price="139">
+                        <div class="product-card-img">
+                            <img src="images/casual_loafers.png" alt="Dune Slip-on" />
+                            <div class="product-card-overlay">
+                                <button class="btn btn-primary add-cart-btn" data-name="Dune Slip-on">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card-body">
+                            <h4 class="product-card-name">Dune Slip-on</h4>
+                            <p class="product-card-price">$139</p>
+                            <div class="product-card-rating">★★★★☆ <span
+                                    style="color:var(--grey);font-size:0.75rem;margin-left:4px;">(15)</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Boots -->
+                    <div class="product-card reveal" data-category="boots" data-price="219">
+                        <div class="product-card-img">
+                            <img src="images/chelsea_boots.png" alt="Midnight Chelsea" />
+                            <div class="product-card-overlay">
+                                <button class="btn btn-primary add-cart-btn" data-name="Midnight Chelsea">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card-body">
+                            <h4 class="product-card-name">Midnight Chelsea</h4>
+                            <p class="product-card-price">$219</p>
+                            <div class="product-card-rating">★★★★★ <span
+                                    style="color:var(--grey);font-size:0.75rem;margin-left:4px;">(38)</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Sport -->
+                    <div class="product-card reveal" data-category="sport" data-price="179">
+                        <div class="product-card-img">
+                            <img src="images/sport_runners.png" alt="Storm Runner" />
+                            <div class="product-card-overlay">
+                                <button class="btn btn-primary add-cart-btn" data-name="Storm Runner">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card-body">
+                            <h4 class="product-card-name">Storm Runner</h4>
+                            <p class="product-card-price">$179</p>
+                            <div class="product-card-rating">★★★★☆ <span
+                                    style="color:var(--grey);font-size:0.75rem;margin-left:4px;">(23)</span></div>
+                        </div>
+                    </div>
+
+                    <div class="product-card reveal" data-category="sneakers" data-price="199">
+                        <div class="product-card-img">
+                            <img src="images/sneakers_white_gold.png" alt="Aura Sneaker" />
+                            <div class="product-card-overlay">
+                                <button class="btn btn-primary add-cart-btn" data-name="Aura Sneaker">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                        <div class="product-card-body">
+                            <h4 class="product-card-name">Aura Sneaker</h4>
+                            <p class="product-card-price">$199</p>
+                            <div class="product-card-rating">★★★★★ <span
+                                    style="color:var(--grey);font-size:0.75rem;margin-left:4px;">(61)</span></div>
+                        </div>
+                    </div>
+
+                    <!-- No results message -->
+                    <div class="no-results" id="noResults" style="display:none;">
+                        <div class="no-results-icon">🔍</div>
+                        <p class="no-results-text">No products match your filters. Try adjusting your selection.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-brand-name">Luxora</h3>
+                    <p class="footer-brand-text">Redefining luxury footwear since 2018. Crafted for those who walk with
+                        purpose and style.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="product.html">Collections</a></li>
+                        <li><a href="contact.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Stay Updated</h4>
+                    <p class="footer-newsletter-text">Subscribe for exclusive drops, early access, and members-only
+                        offers.</p>
+                    <form class="footer-newsletter-form" onsubmit="return false;">
+                        <input type="email" placeholder="Enter your email" />
+                        <button type="submit">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copy">&copy; 2026 Luxora. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+    <!-- Cart Toast -->
+    <div class="cart-toast" id="cartToast">
+        <span class="toast-icon"><i class="fas fa-check-circle"></i></span>
+        <span id="toastText">Added to cart!</span>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
